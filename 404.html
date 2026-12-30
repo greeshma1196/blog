@@ -1,25 +1,16 @@
-<!-- ---
+---
 permalink: /404.html
-layout: default
+layout: base
+title: Page not found
 ---
 
-<style type="text/css" media="screen">
-  .container {
-    margin: 10px auto;
-    max-width: 600px;
-    text-align: center;
-  }
-  h1 {
-    margin: 30px 0;
-    font-size: 4em;
-    line-height: 1;
-    letter-spacing: -1px;
-  }
-</style>
-
-<div class="container">
-  <h1>404</h1>
-
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found.</p>
-</div> -->
+<div class="not-found">
+  <p class="not-found-code" aria-hidden="true">404</p>
+  <h1>This page doesn't exist.</h1>
+  <p>It may have moved, or the link has a typo.</p>
+  <p class="not-found-links">
+    <a href="{{ '/' | relative_url }}">← Back to the homepage</a>
+    <a href="{{ '/about/' | relative_url }}">About</a>
+    <a href="{{ '/resume/' | relative_url }}">Resume</a>
+  </p>
+</div>

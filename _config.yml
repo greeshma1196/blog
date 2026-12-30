@@ -1,5 +1,5 @@
 title: Greeshma Mathew
-description: "A software engineer's blog — exploring new concepts, experiments, and personal growth."
+description: "Notes from a software engineer."
 author:
   name: Greeshma Mathew
   email: "greeshma.mathew@gmail.com"
@@ -12,8 +12,16 @@ minima:
         platform: linkedin,
         user_url: "https://www.linkedin.com/in/greeshma-mathew/",
       }
-show_excerpts: true
+show_excerpts: false
+header_pages:
+  - about.markdown
+  - resume.html
 exclude:
   - CLAUDE.md
   - work_log/
   - personas/
+  - _archive/
+  - Gemfile
+  - Gemfile.lock
+  - Makefile
+  - README.md
