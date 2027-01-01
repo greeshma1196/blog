@@ -3,6 +3,7 @@
 // Typography
 $base-font-family: "Space Grotesk", -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 $base-line-height: 1.7;
+$code-font-family: "JetBrains Mono", "Menlo", "Consolas", monospace;
 
 // Light mode colors
 $lm-brand-color:           #FF6B6B;
@@ -15,9 +16,9 @@ $lm-text-color:            #2D2D2D;
 $lm-background-color:      #FFF8F0;
 $lm-code-background-color: #FFF0E0;
 
-$lm-link-base-color:       #E04545;
+$lm-link-base-color:       #C23A3A;
 $lm-link-visited-color:    #C23A3A;
-$lm-link-hover-color:      #FF6B6B;
+$lm-link-hover-color:      #8E2A2A;
 
 $lm-border-color-01:       #F0E0D0;
 $lm-border-color-02:       #E8D5C4;

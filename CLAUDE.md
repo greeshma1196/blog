@@ -17,11 +17,13 @@ Personal blog/portfolio site for Greeshma Mathew, built with Jekyll and hosted o
 - **Theme:** Minima (via `github-pages` gem, v232)
 - **Config:** `_config.yml` — site author, theme, and social links
 - **Posts:** `_posts/` — Markdown files with `YYYY-MM-DD-title.md` naming convention
-- **Pages:** Top-level markdown files (`about.markdown`, `resume.markdown`, `index.md`)
+- **Pages:** `index.md` (homepage), `about.markdown`, `resume.html`, `404.html`
+- **Résumé content:** `_data/resume.yml`, rendered by `resume.html` (edit the YAML, not the template). No PDF download: the page has print styles for Print → Save as PDF
 - **Layouts:** `_layouts/` — `base.html`, `home.html`, `page.html`, `post.html`
-- **Includes:** `_includes/` — partials for header, footer, head, social icons, etc.
+- **Includes:** `_includes/` — partials for header, footer, head, social icons, plus `post-meta.html` and `post-tags.html` shared by the homepage list and articles
 - **Styles:** `_sass/minima/` — SCSS files; `custom-styles.scss` and `custom-variables.scss` for overrides
-- **Assets:** `docs/assets/images/` for post images; `assets/css/style.scss` as the main stylesheet entry point
+- **Assets:** `assets/css/style.scss` is the main stylesheet entry point; put new post images under `assets/images/`
+- **Design:** light mode only, cream background, coral (#FF6B6B) as the single accent; link colour #C23A3A. Keep text at WCAG AA contrast or better
 
 ## Work Log
 
@@ -36,5 +38,6 @@ Personal blog/portfolio site for Greeshma Mathew, built with Jekyll and hosted o
 
 ## Notes
 
-- The `_site/` directory is the build output and is committed to the repo (used for GitHub Pages). It should not be edited directly.
+- The `_site/` directory is local build output and is gitignored; GitHub Pages builds the site itself from the branch. Never edit it directly.
+- Unpublished posts live in `_archive/posts/` (with their images in `_archive/images/`); Jekyll does not build underscore folders.
 - The site uses the `github-pages` gem rather than standalone Jekyll, so available plugins and Jekyll version are constrained by GitHub Pages compatibility.
